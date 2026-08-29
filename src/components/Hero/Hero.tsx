@@ -32,7 +32,7 @@ const Hero = () => {
     }, []);
 
     return (
-        <section className="relative w-full min-h-[500px] bg-white flex flex-col md:flex-row items-center justify-between px-10 py-16 overflow-hidden">
+        <section className="relative w-full min-h-125 bg-white flex flex-col md:flex-row items-center justify-between px-10 py-16 overflow-hidden">
 
 
             {/* Left Content */}

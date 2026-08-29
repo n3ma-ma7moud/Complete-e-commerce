@@ -49,7 +49,7 @@ const ProductActions: React.FC<ProductActionsProps> = ({ product }) => {
                 {/* Add to Cart Button */}
                 <Button
                     onClick={handleAddToCart}
-                    className="flex-grow h-14 bg-[#B43C36] hover:bg-red-800 text-white rounded-none uppercase tracking-[0.2em] font-bold text-xs flex items-center justify-center gap-3 transition-all active:scale-[0.98]"
+                    className="grow h-14 bg-[#B43C36] hover:bg-red-800 text-white rounded-none uppercase tracking-[0.2em] font-bold text-xs flex items-center justify-center gap-3 transition-all active:scale-[0.98]"
                 >
                     <ShoppingBag size={18} />
                     Add To Cart

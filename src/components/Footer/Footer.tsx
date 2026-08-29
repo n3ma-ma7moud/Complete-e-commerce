@@ -18,7 +18,7 @@ const Footer = () => {
                     </p>
                     <div className="space-y-4">
                         <div className="flex items-start gap-3 text-gray-500 text-sm">
-                            <MapPin className="w-5 h-5 flex-shrink-0 mt-0.5" />
+                            <MapPin className="w-5 h-5 shrink-0 mt-0.5" />
                             <span>123 Shop Street, Octoper City, DC 12345</span>
                         </div>
                         <div className="flex items-center gap-3 text-gray-500 text-sm">

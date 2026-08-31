@@ -55,7 +55,7 @@ const Hero = () => {
             </div>
 
             {/* Right Carousel */}
-            <div className="md:w-1/2 flex items-center justify-center mt-10 md:mt-0 relative h-[400px] w-full">
+            <div className="md:w-1/2 flex items-center justify-center mt-10 md:mt-0 relative h-100 w-full">
                 {products.map((product, index) => (
                     <div
                         key={index}
